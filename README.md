@@ -13,14 +13,14 @@ GitHub Pages site, anyone who knows the endpoint can access it.
 
 ## Discount source
 
-Discounts are in pounds and follow `Black Friday 2026 List for Delivery.xlsx`:
+Discounts are in pounds and follow the Winter 2026 list (`Delivery File v2 1.xlsx`):
 
-- `/`: `Inhome Final DIscount List` (110 boilers, face-to-face).
-- `/office-voice/`: `Voice Final DIscount List` (63 boilers).
-- `/online/`: `Online Final DIscount List` (54 boilers).
+- `/`: `Inhome` sheet (119 boilers, face-to-face).
+- `/office-voice/`: `Voice` sheet (73 boilers).
+- `/online/`: `Online` sheet (51 boilers).
 
 Match records by trimmed CBLR code. Each page lists only the boilers on its
-channel's sheet, excluding Ariston boilers as requested.
+channel's sheet. £0 boilers not already listed on Inhome or Voice are left out.
 
 ## Prices
 
